@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/card_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/card_border"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Top row: Meeting Date/Time + Action buttons (Edit/Delete) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:contentDescription="Date"
+                android:src="@drawable/ic_calendar"
+                app:tint="@color/primary_warm_saffron" />
+
+            <TextView
+                android:id="@+id/tv_meeting_date_time"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:textColor="@color/primary_warm_saffron"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="Nov 14, 2026 • 02:30 PM" />
+
+            <!-- Edit Button -->
+            <ImageButton
+                android:id="@+id/btn_edit_meeting"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Edit meeting"
+                android:src="@drawable/ic_edit"
+                app:tint="@color/secondary_text" />
+
+            <!-- Delete Button -->
+            <ImageButton
+                android:id="@+id/btn_delete_meeting"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginStart="4dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Delete meeting"
+                android:src="@drawable/ic_delete"
+                app:tint="@color/error" />
+        </LinearLayout>
+
+        <!-- Author row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/iv_meeting_author_avatar"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:contentDescription="Faculty avatar"
+                android:src="@drawable/ic_user_avatar_placeholder"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full" />
+
+            <TextView
+                android:id="@+id/tv_meeting_author"
+                android:layout_width="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_height="wrap_content"
+                android:textColor="@color/muted_text"
+                android:textSize="12sp"
+                tools:text="Logged by Dr. Rajesh Varma (Guide)" />
+        </LinearLayout>
+
+        <!-- Discussion Notes -->
+        <TextView
+            android:id="@+id/tv_meeting_notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="3dp"
+            android:textColor="@color/primary_text"
+            android:textSize="14sp"
+            tools:text="Reviewed Sprint 2 architecture. Guided team to isolate inference pipeline from telemetry streaming to maintain 60 FPS. Validated hardware sensor requirements." />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

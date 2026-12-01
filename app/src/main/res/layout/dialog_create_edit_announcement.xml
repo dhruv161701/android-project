@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet_dialog"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Drag Handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="@color/card_border" />
+
+    <!-- Dialog Title -->
+    <TextView
+        android:id="@+id/tv_dialog_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create Announcement"
+        android:textColor="@color/primary_text"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Title Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Announcement Title *"
+        app:boxStrokeColor="@color/primary_warm_saffron"
+        app:hintTextColor="@color/primary_warm_saffron">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_announcement_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences"
+            android:textColor="@color/primary_text"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Category Dropdown -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Category"
+        app:boxStrokeColor="@color/primary_warm_saffron"
+        app:hintTextColor="@color/primary_warm_saffron">
+
+        <AutoCompleteTextView
+            android:id="@+id/actv_category"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:text="General"
+            android:textColor="@color/primary_text"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Target Audience Dropdown -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Target Audience"
+        app:boxStrokeColor="@color/primary_warm_saffron"
+        app:hintTextColor="@color/primary_warm_saffron">
+
+        <AutoCompleteTextView
+            android:id="@+id/actv_target_audience"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:text="All Users"
+            android:textColor="@color/primary_text"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Message Body Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Announcement Body *"
+        app:boxStrokeColor="@color/primary_warm_saffron"
+        app:hintTextColor="@color/primary_warm_saffron">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_announcement_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:textColor="@color/primary_text"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Cloudinary File Attachment Section -->
+    <LinearLayout
+        android:id="@+id/layout_announcement_attachment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_attach_document"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Attach Paper / Doc (Cloudinary)"
+            android:textColor="@color/primary_warm_saffron"
+            android:textSize="12sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_upload_file"
+            app:iconSize="16dp"
+            app:iconTint="@color/primary_warm_saffron"
+            app:strokeColor="@color/primary_warm_saffron" />
+
+        <TextView
+            android:id="@+id/tv_attached_file_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="No file attached (Max 10MB)"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp" />
+
+        <ImageView
+            android:id="@+id/btn_remove_attachment"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="Remove attachment"
+            android:src="@drawable/ic_cancel"
+            android:visibility="gone"
+            app:tint="@color/error" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progress_attachment_upload"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_dialog_cancel"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="Cancel"
+            android:textColor="@color/secondary_text" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save_draft"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:text="Save Draft"
+            android:textColor="@color/primary_text"
+            app:cornerRadius="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_publish_now"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:text="Publish Now"
+            android:textColor="@color/card_surface"
+            app:backgroundTint="@color/primary_warm_saffron"
+            app:cornerRadius="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

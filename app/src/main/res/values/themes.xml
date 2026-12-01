@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Projam" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="android:windowBackground">@color/page_background</item>
+        <item name="android:colorBackground">@color/page_background</item>
+        <item name="colorPrimary">@color/primary_warm_saffron</item>
+        <item name="colorPrimaryDark">@color/primary_pressed</item>
+        <item name="colorSecondary">@color/secondary_deep_olive</item>
+        <item name="colorTertiary">@color/tertiary_terracotta</item>
+        <item name="colorSurface">@color/card_surface</item>
+        <item name="colorOnSurface">@color/primary_text</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorError">@color/error</item>
+
+        <!-- System Bars -->
+        <item name="android:statusBarColor">@color/page_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/page_background</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <!-- Typography colors -->
+        <item name="android:textColorPrimary">@color/primary_text</item>
+        <item name="android:textColorSecondary">@color/secondary_text</item>
+    </style>
+
+    <style name="Theme.Projam" parent="Base.Theme.Projam" />
+</resources>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/card_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/card_border"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header: Title & Status Badge -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="top">
+
+            <TextView
+                android:id="@+id/tv_project_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/primary_text"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:text="Project Title" />
+
+            <TextView
+                android:id="@+id/tv_project_status_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_status_badge_in_progress"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:textColor="@color/primary_warm_saffron"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:text="IN PROGRESS" />
+        </LinearLayout>
+
+        <!-- Team Name & Guide -->
+        <TextView
+            android:id="@+id/tv_team_and_guide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/secondary_text"
+            android:textSize="13sp"
+            android:text="Team Alpha • Guide: Dr. Rajesh Varma" />
+
+        <!-- Warning Badges Row: Stalled & Overdue Tasks -->
+        <LinearLayout
+            android:id="@+id/layout_warning_badges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_stalled_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_status_badge_rejected"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="2dp"
+                android:textColor="@color/error"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:text="STALLED"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_overdue_tasks_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_status_badge_revision"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="2dp"
+                android:textColor="@color/tertiary_terracotta"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:text="OVERDUE TASKS"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Task Completion Progress Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_tasks_progress_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/primary_text"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:text="Task Completion" />
+
+            <TextView
+                android:id="@+id/tv_tasks_progress_percent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/primary_warm_saffron"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:text="85% (17/20)" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/pb_project_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:layout_marginTop="6dp"
+            android:max="100"
+            android:progress="85"
+            android:progressTint="@color/primary_warm_saffron"
+            android:progressBackgroundTint="@color/subtle_border" />
+
+        <!-- Footer: Deliverables & Last Activity -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_deliverable_status"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/secondary_text"
+                android:textSize="11sp"
+                android:text="Deliverables: Accepted" />
+
+            <TextView
+                android:id="@+id/tv_last_activity"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/muted_text"
+                android:textSize="11sp"
+                android:text="Active 2h ago" />
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

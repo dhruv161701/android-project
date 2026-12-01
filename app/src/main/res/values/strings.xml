@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Projam</string>
+    <string name="tagline">University Project &amp; Review Management</string>
+    <string name="welcome_intro">Projam coordinates university project workflows, guide mentorship, milestone tracking, and panel evaluations across departments.</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="signing_in">Signing in with Google…</string>
+    <string name="authenticating">Authenticating…</string>
+
+    <string name="role_selection_title">Select Your Role</string>
+    <string name="role_selection_subtitle">Choose your application role for this development and testing session.</string>
+    <string name="dev_disclaimer_title">Development Testing Mode</string>
+    <string name="dev_disclaimer_desc">This role selector is a temporary development feature. In production, roles are assigned securely by university domain policy and trusted server authorization.</string>
+
+    <string name="role_student_title">Student</string>
+    <string name="role_student_desc">Submit project milestones, coordinate team tasks, and review panel evaluations.</string>
+
+    <string name="role_guide_title">Faculty</string>
+    <string name="role_guide_desc">Mentor student teams, approve project proposals, track milestones, and participate in scheduled review panels.</string>
+
+    <string name="role_faculty_title">Faculty</string>
+    <string name="role_faculty_desc">Mentor student teams, approve project proposals, track milestones, and participate in scheduled review panels.</string>
+
+    <string name="role_review_title">Review Panel Faculty</string>
+    <string name="role_review_desc">Conduct project vivas, evaluate deliverables, and record structured rubrics.</string>
+
+    <string name="role_hod_title">HOD</string>
+    <string name="role_hod_desc">Oversee departmental projects, schedule review panels, and monitor academic outcomes.</string>
+
+    <string name="continue_button">Continue</string>
+
+    <string name="complete_profile_title">Complete Your Profile</string>
+    <string name="complete_profile_subtitle">Confirm your authenticated Google identity and selected role to proceed.</string>
+    <string name="label_name">Full Name</string>
+    <string name="label_email">Google Email</string>
+    <string name="label_role">Selected Role</string>
+    <string name="confirm_and_continue">Confirm &amp; Continue</string>
+
+    <string name="placeholder_welcome">Welcome to Projam</string>
+    <string name="placeholder_desc">Batch 1 account setup is complete! Your Google authentication and role session are active. Comprehensive dashboards and workspaces will be introduced in Batch 2.</string>
+    <string name="logout_button">Sign Out</string>
+    <string name="error_auth_cancelled">Google authentication was cancelled or dismissed.</string>
+    <string name="error_network">Unable to connect. Please check your internet connection and try again.</string>
+    <string name="error_generic">Authentication encountered an error. Please try again.</string>
+</resources>

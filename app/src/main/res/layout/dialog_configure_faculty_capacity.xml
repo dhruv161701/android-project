@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/bg_bottom_sheet_dialog">
+
+    <TextView
+        android:id="@+id/tv_dialog_faculty_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Configure Guide Capacity"
+        android:textColor="#171717"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_dialog_assigned_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Currently guiding 2 teams"
+        android:textColor="#6B665D"
+        android:textSize="13sp" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Maximum Teams Capacity (e.g. 3, 4, 5)"
+        app:boxStrokeColor="#C77720"
+        app:hintTextColor="#C77720">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_max_teams"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:text="3"
+            android:textColor="#171717"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/switch_is_eligible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:checked="true"
+        android:text="Eligible for New Guide Requests"
+        android:textColor="#171717"
+        android:textSize="14sp" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Designation"
+        app:boxStrokeColor="#C77720"
+        app:hintTextColor="#C77720">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_faculty_designation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#171717"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/layout_faculty_department"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Department"
+        app:boxStrokeColor="#C77720"
+        app:hintTextColor="#C77720">
+
+        <AutoCompleteTextView
+            android:id="@+id/et_faculty_department"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:textColor="#171717"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Over capacity warning in dialog -->
+    <TextView
+        android:id="@+id/tv_dialog_over_capacity_warning"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_banner_warning"
+        android:padding="8dp"
+        android:text="⚠️ Reducing capacity below currently assigned teams will NOT delete active assignments, but will put the faculty in an over-capacity state and block new requests."
+        android:textColor="#8C4A00"
+        android:textSize="11sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_dialog_error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#B85C38"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_dialog_cancel"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:textColor="#6B665D" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_dialog_save"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#C77720"
+            android:text="Save Capacity"
+            android:textColor="#FFFDF7" />
+    </LinearLayout>
+
+</LinearLayout>

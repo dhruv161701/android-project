@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet_dialog"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Drag Handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="@color/card_border" />
+
+    <!-- Category & Audience Badges -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_detail_ann_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"
+            android:textColor="@color/primary_warm_saffron"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            tools:text="Submission" />
+
+        <TextView
+            android:id="@+id/tv_detail_ann_audience"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_status_badge_verified"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"
+            android:textColor="@color/secondary_deep_olive"
+            android:textSize="11sp"
+            tools:text="All Students" />
+
+        <TextView
+            android:id="@+id/tv_detail_ann_date"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            tools:text="15 Feb 2026" />
+    </LinearLayout>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tv_detail_ann_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:textColor="@color/primary_text"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        tools:text="Final Year Project Documentation Submission Deadline" />
+
+    <!-- Author & Department -->
+    <TextView
+        android:id="@+id/tv_detail_ann_author"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/secondary_text"
+        android:textSize="13sp"
+        tools:text="Published by: Prof. Ramesh Joshi • Computer Engineering" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="16dp"
+        android:background="@color/card_border" />
+
+    <!-- Full Message Content -->
+    <TextView
+        android:id="@+id/tv_detail_ann_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="5dp"
+        android:textColor="@color/primary_text"
+        android:textSize="14sp"
+        tools:text="All project teams must submit their finalized SRS and Architectural Design documents by March 15, 2026. Hard copy submissions should be deposited at the CE Department Office." />
+
+    <!-- Attached Document Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_detail_ann_attachment"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:text="View Attached Paper / Document (Cloudinary)"
+        android:textColor="@color/primary_warm_saffron"
+        android:visibility="gone"
+        app:cornerRadius="10dp"
+        app:icon="@drawable/ic_upload_file"
+        app:iconTint="@color/primary_warm_saffron"
+        app:strokeColor="@color/primary_warm_saffron" />
+
+    <!-- Close Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_detail_ann_close"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:text="Dismiss"
+        android:textColor="@color/primary_text"
+        app:backgroundTint="#ECE7DC"
+        app:cornerRadius="10dp" />
+
+</LinearLayout>
